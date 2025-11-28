@@ -1,0 +1,3 @@
+[submodule "garmin-planner"]
+	path = garmin-planner
+	url = git@github.com:apsureda/garmin-planner.git
